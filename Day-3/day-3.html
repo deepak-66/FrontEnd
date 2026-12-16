@@ -1,0 +1,73 @@
+<!-- Today  class about forms in html-->
+ <!DOCTYPE html>
+<html lang="en">
+    <head>  
+        <title>Basic Form</title>
+    </head>
+<body>
+
+<h1> Basic Form </h1>
+
+ <form action="">
+    <label for ="email">Email</lable>
+    <input  id="email" name="mail" type="text" required><br>
+
+    <label for="password">Password</label>
+    <input  id="password" name="password" type="password" required><br>
+
+    <label for="dob">Date of Birth</label>
+    <input  id="dob" name="dob" type="date" required><br>
+
+    <label for="resume">Upload Resume</label>
+    <input  id="resume" name="resume" type="file" required><br>
+
+    <label for="search">Search</label>
+    <input  id="search" name="search" type="text"><br>
+
+    <lable for="">select your experties</lable>
+    <input type="range"><br>
+
+    <label for="linkedin">Linkedin url</label>
+    <input  id="linkedin" name="linkedin" type="url"><br>
+</form>
+    <!--Radio Buttons-->
+<form action="">
+    Select your stack:<br>
+    <input type="radio" id="Python" name="stack" value="Python">
+    <label for="Python">Python</label><br>
+    <input type="radio" id="Java" name="stack" value="Java">
+    <label for="Java">Java</label><br>
+
+    <input type="radio" id="mern" name="stack" value="mernstack">
+    <label for="mern"> MERN Stack</label><br>
+</form>
+
+<!Checkbox>
+<form action="">
+
+    select yoru skills:<br>
+    <input type="checkbox" id="html" name="skills" value="html">
+    <label for="html">HTML</label><br>
+
+    <input type="checkbox" id="css" name="skills" value="css">
+    <label for="css">CSS</label><br>
+    
+    <input type="checkbox" id="js" name="skills" value="js">
+    <label for="js">JavaScript</label><br>
+
+
+<!--Dropdown-->
+Select your qualification:<br>
+<select name="qualification" id="qualification">
+    <option value="btech">B.Tech</option>
+    <option value="mtech">Degree</option>
+    <option value="mba">Masters</option>
+</select> 
+<!--Textarea-->
+Give FeedBack:<br>
+<textarea name="feedback" id="feedback" cols="30" rows="10"></textarea><br>
+
+
+    <button type="Submit">Submit</button>
+
+</body>
