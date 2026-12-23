@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card img{
+            width:300px;
+            height: 300px;
+        }
+        .Parent{
+            text-align: center;
+        }
+        .card{
+            background: pink;
+            width: 25%;
+            display: inline-block;
+            padding: 10px;
+            margin: 10px;
+            box-shadow: 0px 0px 8px 1px black;
+            transition: all 0.5s;
+        }
+        .card:hover{
+
+            background: rgb(145, 90, 99);
+            color: white;
+            transform: translate(-20px,-20px);
+            transform: rotate(10deg);
+            transform: scale(1.1);
+        }
+        .container{
+            text-align: center;
+            color:rgb(145, 90, 99);
+            background: lightsalmon;
+            height: 500px;
+            background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZVuVneb_gkmZsOQRLNG3alqmCiHJiupSH8o2PegmYzQ&s=10');
+            background-repeat:no-repeat;
+            background-size: 100% 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="Parent">
+        <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuA56rxOWofr-nuSEaSiwbMS71NvHJI0LtPrXsT91oZQ&s=10" alt=""></div>
+            <h1>Hello Guys..! Welcome to HTML</h1>
+            <p>Explaore the Fullstack</p>
+            <button>View Details</button>
+        </div>
+         <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvtZQspjlEYe0rfaflmAJmdNUQS8X1dhlFkSxOtvLvww&s=10" alt=""></div>
+            <p>Explaore the Html</p>
+            <button>View Details</button>
+        </div>
+         <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIB1OrYGgx2sVW-k5PCg8OubHPaMOEOkVIG98UD3QgQ&s=10" alt=""></div>
+            <p>Explaore the Python</p>
+            <button>View Details</button>
+        </div>
+    </div>
+    <div class="container">Content</div>
+</body>
+</html>
