@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* div{
+            background: yellow;
+            width: 50%;
+            height: 50%;
+        }
+        div>p{
+            background: Red;
+            width: 50%;
+            height: 50%;
+            font-size: 1%;
+        } */
+        .parent{
+            background: rgb(235, 217, 220);
+            align-content: center;
+            display:flex;
+            justify-content: center;
+            justify-content: end;
+            justify-content: start;
+            justify-content: space-between;
+            justify-content: space-evenly;
+            justify-content: space-around;
+            /* flex-wrap: wrap; */
+            height: 100vh; 
+            flex-direction: row; 
+            align-content: stretch;
+            
+        }
+        .child{
+            background:pink;
+            width: 20%;
+            height: 20px;
+            /* margin: 20px; */
+            padding: 40px;
+            text-align: center;
+            font-size:30px;
+            color: rgb(255, 255, 255);
+            border-style: dashed;
+            border: 2px;
+            border-color: rgb(0, 0, 0);
+            
+        }
+    </style>
+</head>
+<body>
+    <!-- <div>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, labore.
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div> -->
+    <div class="parent">
+        <div class="child">Content-1</div>
+        <div class="child">Content-2</div>
+        <div class="child">Content-3</div>
+        <div class="child">Content-4</div>
+        <div class="child">Content-5</div>
+        <div class="child">Content-6</div>
+        <div class="child">Content-7</div>
+        <div class="child">Content-8</div>
+    </div>
+</body>
+</html>
