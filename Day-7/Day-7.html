@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        header,footer{
+            background: lightblue;
+            padding:30px;
+            text-align: center;
+        }
+        header button{
+            color:white;
+            background: rgb(67, 99, 129);
+            padding:30px;
+            border:none;
+            border-radius: 20px;
+            margin:5px;
+            transition: all 0.3s;
+        }
+        header button:hover{
+            background: rgb(47, 71, 92);
+            transform:translate(0,-5px);
+        }
+        .s1{
+            background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.5)),url('https://blog-media.almagrow.in/Untitled_1080_1080_px_1080_1080_px_1_940934ff87.jpg');
+            color:rgb(0, 157, 255);
+            background-size: 100% 100%;
+            padding:200px 150px;
+            text-align: center;
+            font-size: 1.3rem;
+        }
+        .s2{
+            padding:70px;
+            text-align: center;
+            background-color: rgb(255, 255, 255);
+        
+        }
+        .box{
+            color:white;
+            font-size: 30px;
+            font-weight: 900px;
+            width: 20%;
+            padding: 50px;
+            display: inline-block;
+            border-radius: 10px;
+            margin: 10px;
+            box-shadow: 0px 0px 5px 1px black;
+            transition: all 0.3s;
+        }
+        .box:hover{
+            background: rgb(255, 255, 255);
+            transform:translate(0,-5px);
+        }
+        .s3{
+            padding: 40px;
+            text-align: center;
+            background-color: lightblue;
+        }
+        .card{
+            width: 30%;
+            border:2px solid rgba(0, 179, 255, 0.543);
+            background-color: aqua;
+            border-radius: 20px;
+            padding: 30px;
+            display: inline-block;
+            padding: 30px;
+            font-size: 1.2rem;
+        
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Content</button>
+    </header>
+    <section class="s1">
+        <h1>Learn CSS through Projects</h1>
+        <p>
+            This Project demonstrate CSS Colors, Backgrounds,
+            Flexbox ,Box Model , Typograpy,Shadows, and Pesponsive Design in 
+            one modern webpages.
+        </p>
+    </section>
+    <section class="s2">
+        <h1>CSS Color</h1>
+        <div class="container">
+            <div class="box" style="background: red">Red</div>
+            <div class="box" style="background:blue">Blue</div>
+            <div class="box" style="background: green">Green</div>
+            <div class="box" style="background:violet">Voilate</div>
+        </div>
+    </section>
+    <section class="s3">
+        <h1>CSS Box Model</h1>
+        <div class="parent">
+            <div class="card">
+                <h3>Card One</h3>
+                <p>Padding Creates space inside the element. Border sourrands the content. Margin creates space</p>
+            </div>
+            <div class="card">
+                <h3>Card Two</h3>
+                <p>Padding Creates space inside the element. Border sourrands the content. Margin creates space</p>
+            </div>
+            <div class="card">
+                <h3>Card Three</h3>
+                <p>Padding Creates space inside the element. Border sourrands the content. Margin creates space</p>
+            </div>
+        </div>
+    </section>
+    <section class="s4">
+        <h1>CSS Fonts</h1>
+        <div class="s4box">Light Font weight</div>
+        <div class="s4box">Light Font weight</div>
+        <div class="s4box">Light Font weight</div>
+        <p>
+            This Paragraph Demonstrate Font family Practice
+        </p>
+    </section> 
+    <footer>
+        🄯 2026 CSS Learnig Project | Designed for Frontend Practice.
+    </footer>  
+</body>
+</html>
